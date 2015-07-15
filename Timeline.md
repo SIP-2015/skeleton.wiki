@@ -1,4 +1,4 @@
-Below is a list of the available tasks made by the SIP-2015 trainers, placed in the recommended order of completion. These can be found in the `tasks` folder. The respective powerpoint lesson for a given task can be found under a similar name in the `lessons` folder. The powerpoints themselves can be found in `lessons/Presentation` and their PDF versions (in case you cannot open the powerpoints) can be found in `lessons/PDF`.
+Below is a list of the available tasks made by the SIP-2015 trainers, placed in the recommended order of completion. These can be found in the [tasks](https://github.com/SIP-2015/skeleton/tree/master/tasks) folder. The respective powerpoint lesson for a given task can be found under a similar name in the [lessons](https://github.com/SIP-2015/skeleton/tree/master/lessons) folder. The powerpoints themselves can be found in `lessons/Presentation` and their PDF versions (in case you cannot open the powerpoints) can be found in `lessons/PDF`.
 
 
 
