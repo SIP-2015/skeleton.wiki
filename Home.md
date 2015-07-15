@@ -1,2 +1,2 @@
 Welcome to the wiki for the SIP-2015 Curriculum. This page will serve as a guide through the lessons and tasks available to learn basic C++ and parallel processing.
-A few tools are required in order to make full use of the resources available here. The first is a C++ compiler, and the second is a terminal emulator capable of working with Bash. The (GNU Compiler Collection)[https://gcc.gnu.org/onlinedocs/gcc-3.3.5/gcc/G_002b_002b-and-GCC.html]
+A few tools are required in order to make full use of the resources available here. The first is a C++ compiler, and the second is a terminal emulator capable of working with Bash. The [GNU Compiler Collection](https://gcc.gnu.org/onlinedocs/gcc-3.3.5/gcc/G_002b_002b-and-GCC.html)
