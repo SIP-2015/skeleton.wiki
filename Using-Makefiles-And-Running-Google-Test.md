@@ -9,6 +9,6 @@ There are some cases where a Google Test file will be present but there will be 
 
 `g++ -Wall -std=c++11 <your files here> -lgtest -pthread -o <output file name>`
 
-You should replace the <your files here> with the names of the files your wish to compile and <output file name> with whatever you want the compiled result to be called. For example, the following command would compile the functions task with its test file, sending the compiled results to a file named "functions_test":
+You should replace the \<your files here\> with the names of the files your wish to compile and \<output file name\> with whatever you want the compiled result to be called. For example, the following command would compile the functions task with its test file, sending the compiled results to a file named "functions_test":
 
 `g++ -Wall -std=c++11 functions_test.cpp functions.cpp -lgtest -pthread -o functions_test`
