@@ -1,0 +1,1 @@
+Notice: If you are teaching this course, teaching a similar course, or have good reason to require them, solutions to the tasks present on this repository are available upon request if your request is deemed valid. A method of requesting access to the solutions will be available soon.
