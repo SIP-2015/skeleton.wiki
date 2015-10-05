@@ -1,3 +1,3 @@
 Notice 1: If you are teaching this course, teaching a similar course, or have good reason to require them, solutions to the tasks present on this repository are available upon request if your request is deemed valid. A method of requesting access to the solutions will be available soon.
 
-Notice 2: We do not guarantee that any of the content included in or linked to from this repository is safe to run on your computer nor do we guarantee that any of it will work. Please ensure that you are comfortable compiling and/or running and/or installing any of it yourself before doing so. 
+Notice 2: We do not guarantee that any of the content included in or linked to from this repository is safe to run on your computer. We also do not guarantee that any of the previously mentioned content will function as expected. Please ensure that you are comfortable compiling and/or running and/or installing and/or opening any of it yourself before doing so. 
